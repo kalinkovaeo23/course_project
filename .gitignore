@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Проектные папки
+data/
+output/
+models/
+frames_v9/
+
+# Секреты
+.env
+*.pkl
+
+# Файлы логов
+*.log
